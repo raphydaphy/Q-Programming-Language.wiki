@@ -1,3 +1,5 @@
 Welcome to the Q-Programming-Language wiki!
 
-Here you will find information on the syntax of the Q Language. When a working compiler is released, details on how to use and modify it will be put here.
+Here you will find information on how to code in the Q Programming Language. Each main part of the Language is listed in the sidebar to the right. 
+
+If you have any questions, feel free to email me at `raph.hennessy@gmail.com`. Thank you for looking at my repository and have a good day :+1:.
