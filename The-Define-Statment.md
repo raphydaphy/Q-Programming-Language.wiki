@@ -1,3 +1,5 @@
+**As of Q Syntax 0.03, this page is no longer relevant**
+
 Probably the most important word in the q language is 'define' as it is used to create variables, change variable values, create templates, change values inside templates, create different kinds of loops, initiate conditional statements and many other powerful things in q.
 
 Here is a simple breakdown of how the define statment works:
