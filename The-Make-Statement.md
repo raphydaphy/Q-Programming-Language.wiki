@@ -16,3 +16,5 @@ However, this would not define anything about what the `uint8` template is, and 
 As you can see, creating new variable types is relatively simple and is an efficient way to manage the variables you use in your code and help define there purpose.
 
 It is important to note that any variable types you define yourself are seen the same as there base type, `integer`, `array` or `string` to the computer, but the compiler will treat them as how you define them to be - preventing you from storing 16 bit values in an eight bit datatype and other things like that.
+
+Another important note is that although the `make` statement is limited to being used only in the `data` section of your code, it can actually also be used inside `function blocks` to create function-wide variables that are not accessible outside the function.
