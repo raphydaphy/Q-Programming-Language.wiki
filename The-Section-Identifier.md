@@ -62,4 +62,4 @@ Obviously you probably want some things in your `data` section or your program w
 
 As you can see, we have a few comments and a few variable declarations in this example. We also set the value of `myCoolString` to `Hello World` at the end of the section.
 
-Overall, the `data` section can only include `set` and `make` statements, and is the only place in your program that you can declare variables to use in the `text` section in.
+Overall, the `data` section can only include `set` and `make` statements, and is the only place in your program that you can declare variables to use in the `text` section in. It is important to note, however, that the `make` statement **can** actually be used *outside* of the `data` section. This is only permitted inside `function blocks` and the variables created inside `function blocks` are not accessible anywhere outside them. It is also permitted to use the `make` statement inside `for block headers` and again these are only accessible inside the associated `for block`.
