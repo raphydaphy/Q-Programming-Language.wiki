@@ -1,5 +1,5 @@
 # Navigation
----
+***
 
 ## About Q PL
 [Wiki Home](https://github.com/raphydaphy/Q-Programming-Language/wiki)
