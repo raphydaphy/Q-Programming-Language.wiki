@@ -7,12 +7,18 @@
 
 
 ### Learn Q PL
-[Commenting](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Comment-Block)
+
+#### Statements
 
 [Move Statement](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Move-Statement)
 
-[Basic Sections](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Section-Identifier)
+[Make Statement](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Make-Statement)
 
 [Set Statement](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Set-Statement)
 
-[Make Statement](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Make-Statement)
+#### Identifiers
+[Section Identifiers](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Section-Identifier)
+
+[Comment Identifiers](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Comment-Block)
+
+[Include Identifiers]()
