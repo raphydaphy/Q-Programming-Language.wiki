@@ -3,7 +3,7 @@
 ### About Q PL
 [Wiki Home](https://github.com/raphydaphy/Q-Programming-Language/wiki)
 
-[What is Q PL?]()
+[What is Q PL?](https://github.com/raphydaphy/Q-Programming-Language/wiki/What-is-the-Q-Programming-Language)
 
 
 ### Learn Q PL
