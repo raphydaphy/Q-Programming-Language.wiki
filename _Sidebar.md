@@ -1,12 +1,12 @@
 # Navigation
-***
 
-## About Q PL
+### About Q PL
 [Wiki Home](https://github.com/raphydaphy/Q-Programming-Language/wiki)
 
 [What is Q PL?]()
 
-## Learn Q PL
+
+### Learn Q PL
 [Commenting](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Comment-Block)
 
 [Move Statement](https://github.com/raphydaphy/Q-Programming-Language/wiki/The-Move-Statement)
